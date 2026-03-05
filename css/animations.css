@@ -1,0 +1,106 @@
+/* ============================================
+   OC Painting Pros — Animations
+   ============================================ */
+
+/* Scroll reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Staggered children */
+.services-grid .reveal:nth-child(2) { transition-delay: 0.08s; }
+.services-grid .reveal:nth-child(3) { transition-delay: 0.16s; }
+.services-grid .reveal:nth-child(4) { transition-delay: 0.24s; }
+.services-grid .reveal:nth-child(5) { transition-delay: 0.32s; }
+.services-grid .reveal:nth-child(6) { transition-delay: 0.40s; }
+
+.gallery-grid .reveal:nth-child(2) { transition-delay: 0.06s; }
+.gallery-grid .reveal:nth-child(3) { transition-delay: 0.12s; }
+.gallery-grid .reveal:nth-child(4) { transition-delay: 0.18s; }
+.gallery-grid .reveal:nth-child(5) { transition-delay: 0.24s; }
+.gallery-grid .reveal:nth-child(6) { transition-delay: 0.30s; }
+.gallery-grid .reveal:nth-child(7) { transition-delay: 0.36s; }
+.gallery-grid .reveal:nth-child(8) { transition-delay: 0.42s; }
+.gallery-grid .reveal:nth-child(9) { transition-delay: 0.48s; }
+
+/* Floating phone CTA button */
+.float-cta {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 90;
+  background: var(--color-accent);
+  color: var(--color-white);
+  border: none;
+  border-radius: 100px;
+  padding: 14px 22px;
+  font-size: 15px;
+  font-weight: 700;
+  font-family: var(--font-body);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 4px 20px rgba(217,119,6,0.5);
+  cursor: pointer;
+  text-decoration: none;
+  transform: translateY(80px);
+  opacity: 0;
+  transition: transform 0.4s ease, opacity 0.4s ease, background 0.2s;
+}
+
+.float-cta.visible {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.float-cta:hover {
+  background: var(--color-accent-2);
+  box-shadow: 0 6px 24px rgba(217,119,6,0.6);
+}
+
+/* Pulse ring on phone icon */
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(217,119,6,0.5); }
+  70% { box-shadow: 0 0 0 12px rgba(217,119,6,0); }
+  100% { box-shadow: 0 0 0 0 rgba(217,119,6,0); }
+}
+
+.float-cta { animation: pulse-ring 2.5s infinite 1s; }
+
+/* Hero fade-in on load */
+@keyframes heroFadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.hero-content { animation: heroFadeUp 0.9s ease both; }
+.hero-badge    { animation: heroFadeUp 0.7s ease both; }
+.hero-content h1 { animation: heroFadeUp 0.9s 0.1s ease both; }
+.hero-sub      { animation: heroFadeUp 0.9s 0.2s ease both; }
+.hero-actions  { animation: heroFadeUp 0.9s 0.3s ease both; }
+.hero-trust    { animation: heroFadeUp 0.9s 0.4s ease both; }
+
+/* Nav scroll transition */
+@keyframes slideDown {
+  from { transform: translateY(-8px); opacity: 0; }
+  to   { transform: translateY(0); opacity: 1; }
+}
+
+/* Hamburger → X */
+.hamburger.open span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+  transform: scaleX(0);
+}
+.hamburger.open span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}

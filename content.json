@@ -1,0 +1,84 @@
+{
+  "business_name": "Orange County Painting Pros",
+  "tagline": "Orange County Painters | Painting Contractor | House Painter",
+  "about_text": "Locally owned and operated with over 40 years in business George Parks has earned a reputation of trust, value and commitment in his community. We guarantee you'll love the work we do, and we love our returning customers.",
+  "phone": "949-929-2763",
+  "fax": "949-631-4100",
+  "email": null,
+  "address": "1215 S Beach Blvd, Anaheim, CA 92804",
+  "license": "#1066316",
+  "hours": null,
+  "services": [
+    "Exterior Painting",
+    "Interior Painting",
+    "Wood Repair/Replacement",
+    "Termite Repair",
+    "Stucco Repair",
+    "Waterproofing",
+    "Window Restoration",
+    "Stains & Clear Sealers",
+    "Acoustic Ceiling Removal",
+    "Textured Finishes",
+    "Drywall Repair",
+    "Elastomeric Paints",
+    "Power Washing",
+    "Commercial Painting"
+  ],
+  "commercial_services": [
+    "Apartment Complexes",
+    "Churches",
+    "Hotels",
+    "HOA Communities",
+    "Tilt-Up Buildings"
+  ],
+  "service_areas": [
+    "Anaheim", "Costa Mesa", "Fullerton", "Huntington Beach",
+    "Laguna Hills", "Newport Beach", "Irvine", "Orange",
+    "Garden Grove", "Santa Ana", "Tustin", "Lake Forest",
+    "Aliso Viejo", "Mission Viejo", "Laguna Niguel", "Dana Point",
+    "San Clemente", "Brea"
+  ],
+  "awards": [
+    "Angie's List Super Service Award (3 years in a row)",
+    "Benjamin Moore Partner"
+  ],
+  "testimonials": [],
+  "team_members": [
+    {"name": "George Parks", "role": "Owner/Founder"}
+  ],
+  "social_links": {},
+  "brand_colors": {
+    "primary": "#1a1a1a",
+    "secondary": "#ffffff",
+    "accent": "#0693e3"
+  },
+  "images_downloaded": [
+    "assets/images/exterior-house-painting-orange-county-ca.jpg",
+    "assets/images/exterior-painting-contractor-orange-county-ca.jpg",
+    "assets/images/exterior-painting-orange-county-ca.jpg",
+    "assets/images/favicon.ico",
+    "assets/images/george-parks-project-001.jpg",
+    "assets/images/george-parks-project-002.jpg",
+    "assets/images/george-parks-project-003.jpg",
+    "assets/images/george-parks-project-004.jpg",
+    "assets/images/george-parks-project-005.jpg",
+    "assets/images/george-parks-project-061.jpg",
+    "assets/images/george-parks-project-071.jpg",
+    "assets/images/george-parks-project-081.jpg",
+    "assets/images/george-parks-project-091.jpg",
+    "assets/images/george-parks-project-101.jpg",
+    "assets/images/george-parks-project-111.jpg",
+    "assets/images/george-parks-project-121.jpg",
+    "assets/images/george-parks-project-131.jpg",
+    "assets/images/george-parks-project-141.jpg",
+    "assets/images/george-parks-project-151.jpg",
+    "assets/images/george-parks-project-161.jpg",
+    "assets/images/header-bg.jpg",
+    "assets/images/house-painter-orange-county-ca.jpg",
+    "assets/images/house-painters-orange-county-ca.jpg",
+    "assets/images/house-painting-orange-county-ca.jpg",
+    "assets/images/painting-contractor-commercial-painting-orange-county-ca.jpg",
+    "assets/images/window-exterior-painting-orange-county-ca.jpg",
+    "assets/images/window-restoration-orange-county-ca.jpg"
+  ]
+}
