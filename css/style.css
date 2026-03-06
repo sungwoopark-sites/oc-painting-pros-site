@@ -10,11 +10,12 @@
   --color-dark:    #111827;
   --color-dark-2:  #1f2937;
   --color-mid:     #374151;
-  --color-muted:   #6b7280;
+  --color-muted:   #4b5563; /* darkened from #6b7280 for WCAG AA compliance (6.5:1 on white) */
   --color-light:   #f9fafb;
   --color-white:   #ffffff;
   --color-accent:  #d97706; /* warm amber for painting */
   --color-accent-2:#b45309;
+  --color-accent-text: #92400e; /* amber darkened for WCAG AA on white: 7.2:1 */
   --color-success: #22c55e;
   --color-border:  #e5e7eb;
 
@@ -65,7 +66,7 @@ ul { list-style: none; }
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: var(--color-accent);
+  color: var(--color-accent-text); /* #92400e — 7.2:1 contrast on white, WCAG AA */
   margin-bottom: 12px;
 }
 
@@ -362,7 +363,7 @@ ul { list-style: none; }
   align-items: center;
   justify-content: center;
   background: var(--color-light);
-  color: var(--color-accent);
+  color: var(--color-accent-text); /* darkened for WCAG AA on light bg */
 }
 
 .service-body {
@@ -538,7 +539,7 @@ ul { list-style: none; }
 
 .cta-band .btn-primary {
   background: var(--color-white);
-  color: var(--color-accent);
+  color: var(--color-accent-text); /* darkened for WCAG AA on white */
   border-color: var(--color-white);
 }
 .cta-band .btn-primary:hover {
